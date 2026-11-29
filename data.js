@@ -874,6 +874,19 @@ window.ITINERARY = [
         }
       },
       {
+        "name": "Hamamatsucho Station Takeshiba Pier Pedestrian Deck 濱松町～竹芝ふ頭 步行者甲板📸",
+        "code": "HamamatsuchoDeck",
+        "lat": 35.6566,
+        "lng": 139.7556,
+        "type": "location",
+        "arriveTime": "15:50",
+        "departTime": "16:30",
+        "transport": "池袋搭JR山手線至濱松町，步行約5分鐘至甲板；或新宿搭JR至濱松町約10分鐘",
+        "detail": "JR濱松町站北門右側的步行者甲板，連接濱松町站與竹芝碼頭。日落時分（約16:30左右）可拍到東京鐵塔與電車同框，可看到京濱東北線、山手線、上野東京線、のぞみ、踊り子、ひたち、ゆりかもめ等電車，電車迷私藏景點。12/05日落約16:30，安排此時段最適合拍照。免費、戶外，不需預約。來源：粉絲分享（Threads），出發前確認甲板開放狀況。",
+        "cost": "免費",
+        "day": 4
+      },
+      {
         "name": "TOKYO TOWER Christmas Market 2026🎄",
         "code": "TokyoTowerXmas",
         "lat": 35.6586,
@@ -881,7 +894,7 @@ window.ITINERARY = [
         "type": "location",
         "arriveTime": "16:40",
         "departTime": "17:40",
-        "transport": "池袋→東京鐵塔周邊約 30–40 分（JR／地鐵轉乘與步行；依當日路線確認）",
+        "transport": "濱松町步行者甲板步行至東京鐵塔約 10–15 分鐘；或搭JR山手線/地鐵短途移動（依當日路線確認）",
         "detail": "專案資料列為 2026/11/13–12/25、免費入場、不需預約。安排 1 小時；實際營業時間、攤位及當日活動請出發前查官方公告。",
         "cost": "免費入場（飲食另計）",
         "day": 4
